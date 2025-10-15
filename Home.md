@@ -9,6 +9,8 @@ Here is my text.
 
 ## Heading 2
 
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/ingmar-_fo94DN8yXo-unsplash.jpg)
+
 ### Heading 3
 
 Welcome to the sample-repository1 wiki!
