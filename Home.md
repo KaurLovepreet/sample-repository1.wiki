@@ -9,7 +9,7 @@ Here is my text.
 
 ## Heading 2
 
-![image](https://github.com/KaurLovepreet/sample-repository1.git/ingmar-_fo94DN8yXo-unsplash.jpg)
+![image](https://github.com/KaurLovepreet/sample-repository1/blob/master/ingmar-_fo94DN8yXo-unsplash.jpg)
 
 ### Heading 3
 
