@@ -15,7 +15,7 @@ Here is my text.
 ## Heading 2
 
 ![ingmar-_fo94DN8yXo-unsplash](https://github.com/user-attachments/assets/112f20bb-f82d-42fd-8fb2-735979328e52)
-https://youtu.be/BO7j-X87rM8?t=12
+
 <div align="left">
       <a href="https://www.youtube.com/watch?v=BO7j-X87rM8">
          <img src="https://img.youtube.com/vi/BO7j-X87rM8/0.jpg" style="width:100%;">
